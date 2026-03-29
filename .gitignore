@@ -1,0 +1,12 @@
+# Compiler output
+out/
+cache/
+
+# Deploy artifacts (contains wallet info)
+broadcast/
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
